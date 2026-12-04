@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
+     role="img" aria-label="Audífonos Pulse ANC" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="600" fill="#F7E6D5"/>
+  <g fill="none" stroke="#6B3410" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+
+      <path d="M248 330 v-20 a152 152 0 0 1 304 0 v20"/>
+      <rect x="208" y="320" width="76" height="130" rx="30"/>
+      <rect x="516" y="320" width="76" height="130" rx="30"/>
+      <line x1="248" y1="350" x2="248" y2="420" opacity=".35"/>
+      <line x1="552" y1="350" x2="552" y2="420" opacity=".35"/>
+      </g>
+  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#6B3410">Audífonos Pulse ANC</text>
+</svg>

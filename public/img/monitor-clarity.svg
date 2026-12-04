@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
+     role="img" aria-label="Monitor Clarity 27" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="600" fill="#D7EDED"/>
+  <g fill="none" stroke="#0F4A4A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+
+      <rect x="150" y="140" width="500" height="300" rx="14"/>
+      <rect x="186" y="176" width="428" height="228" rx="6" opacity=".35"/>
+      <line x1="400" y1="440" x2="400" y2="490"/>
+      <line x1="310" y1="492" x2="490" y2="492"/>
+      </g>
+  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#0F4A4A">Monitor Clarity 27</text>
+</svg>

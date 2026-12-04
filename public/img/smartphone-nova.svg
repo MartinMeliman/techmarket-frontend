@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
+     role="img" aria-label="Smartphone Nova 5G" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="600" fill="#E0E2F4"/>
+  <g fill="none" stroke="#2A2F6B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+
+      <rect x="305" y="120" width="190" height="370" rx="26"/>
+      <rect x="327" y="160" width="146" height="270" rx="6" opacity=".35"/>
+      <line x1="372" y1="140" x2="428" y2="140"/>
+      <circle cx="400" cy="458" r="12"/>
+      </g>
+  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#2A2F6B">Smartphone Nova 5G</text>
+</svg>

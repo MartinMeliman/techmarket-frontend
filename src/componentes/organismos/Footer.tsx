@@ -1,0 +1,95 @@
+import { Link } from "react-router-dom";
+
+/* =========================================================
+   ORGANISMO: Footer
+   Pie informativo común a todas las páginas.
+   ========================================================= */
+
+export default function Footer() {
+  // Se calcula al renderizar, así no queda un año fijo en el código
+  const anio = new Date().getFullYear();
+
+  return (
+    <footer className="bg-dark text-light mt-5">
+      <div className="container py-5">
+        <div className="row g-4">
+          <div className="col-12 col-md-4">
+            <p className="h5 fw-bold mb-2">
+              Tech<span className="text-warning">Market</span>
+            </p>
+            <p className="small text-secondary-emphasis mb-1">
+              Tecnología confiable, entregada a tu puerta.
+            </p>
+            <p className="small text-secondary-emphasis mb-0">
+              Av. Providencia 1234, Santiago · +56 2 2345 6789
+            </p>
+          </div>
+
+          <div className="col-6 col-md-3">
+            <h2 className="h6 mb-3">Comprar</h2>
+            <ul className="list-unstyled small">
+              <li className="mb-2">
+                <Link className="link-light text-decoration-none" to="/catalogo">
+                  Catálogo completo
+                </Link>
+              </li>
+              <li className="mb-2">
+                <Link className="link-light text-decoration-none" to="/producto/1">
+                  Producto destacado
+                </Link>
+              </li>
+              <li>
+                <Link className="link-light text-decoration-none" to="/registro">
+                  Crear una cuenta
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="col-6 col-md-3">
+            <h2 className="h6 mb-3">Ayuda</h2>
+            <ul className="list-unstyled small">
+              <li className="mb-2">
+                <Link className="link-light text-decoration-none" to="/contacto">
+                  Contacto
+                </Link>
+              </li>
+              <li className="mb-2">
+                <Link className="link-light text-decoration-none" to="/contacto">
+                  Preguntas frecuentes
+                </Link>
+              </li>
+              <li>
+                <Link className="link-light text-decoration-none" to="/login">
+                  Estado de mi pedido
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="col-12 col-md-2">
+            <h2 className="h6 mb-3">Legal</h2>
+            <ul className="list-unstyled small">
+              <li className="mb-2">
+                <Link className="link-light text-decoration-none" to="/contacto">
+                  Términos
+                </Link>
+              </li>
+              <li>
+                <Link className="link-light text-decoration-none" to="/contacto">
+                  Privacidad
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div className="border-top border-secondary">
+        <p className="container py-3 mb-0 small text-center text-secondary-emphasis">
+          © {anio} TechMarket. Proyecto académico Duoc UC · DSY1104 Desarrollo Fullstack II.
+        </p>
+      </div>
+    </footer>
+  );
+}

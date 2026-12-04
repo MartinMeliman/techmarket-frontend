@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
+     role="img" aria-label="Notebook Vertex 14" font-family="Arial, Helvetica, sans-serif">
+  <rect width="800" height="600" fill="#DCE8F5"/>
+  <g fill="none" stroke="#0B3C6E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+
+      <rect x="190" y="175" width="420" height="260" rx="14"/>
+      <rect x="230" y="212" width="340" height="186" rx="6" opacity=".35"/>
+      <path d="M135 455 h530 l-28 42 h-474 z"/>
+      <line x1="355" y1="470" x2="445" y2="470"/>
+      </g>
+  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#0B3C6E">Notebook Vertex 14</text>
+</svg>

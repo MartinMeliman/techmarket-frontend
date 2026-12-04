@@ -1,0 +1,82 @@
+/* =========================================================
+   TechMarket — estilos propios
+   Bootstrap resuelve la mayor parte. Aquí solo van los ajustes
+   de marca y lo que Bootstrap no trae.
+   ========================================================= */
+
+:root {
+  /* Sobrescribimos el azul y el amarillo de Bootstrap con los
+     colores de marca definidos en la EP1 */
+  --bs-primary: #0056b3;
+  --bs-primary-rgb: 0, 86, 179;
+  --bs-warning: #ff9900;
+  --bs-warning-rgb: 255, 153, 0;
+  --bs-body-bg: #f4f6f9;
+}
+
+.btn-primary {
+  --bs-btn-bg: #0056b3;
+  --bs-btn-border-color: #0056b3;
+  --bs-btn-hover-bg: #003d82;
+  --bs-btn-hover-border-color: #003d82;
+  --bs-btn-active-bg: #003d82;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #0056b3;
+  --bs-btn-border-color: #0056b3;
+  --bs-btn-hover-bg: #0056b3;
+  --bs-btn-hover-border-color: #0056b3;
+}
+
+.btn-warning {
+  --bs-btn-bg: #ff9900;
+  --bs-btn-border-color: #ff9900;
+  --bs-btn-hover-bg: #e68a00;
+  --bs-btn-hover-border-color: #e68a00;
+}
+
+.bg-primary {
+  background-color: #0056b3 !important;
+}
+
+.text-primary {
+  color: #0056b3 !important;
+}
+
+.navbar-nav .nav-link.active {
+  color: #0056b3;
+  border-bottom: 2px solid #ff9900;
+}
+
+/* Aviso flotante que aparece al agregar un producto al carrito */
+.aviso-carrito {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1080;
+  background-color: #14704a;
+  color: #ffffff;
+  padding: 0.875rem 1.25rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* La tarjeta se levanta apenas al pasar el cursor */
+.card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Respeta a quien pidió menos animación en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card:hover {
+    transition: none;
+    transform: none;
+  }
+}
