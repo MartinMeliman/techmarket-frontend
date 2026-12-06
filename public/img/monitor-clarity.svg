@@ -2,8 +2,8 @@
      width="800" height="600" role="img" aria-label="Monitor Clarity 27 QHD">
   <defs>
     <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#EAF0F6"/>
-      <stop offset="1" stop-color="#C5D1DE"/>
+      <stop offset="0" stop-color="#F4F6F9"/>
+      <stop offset="1" stop-color="#D9E0E8"/>
     </linearGradient>
     <radialGradient id="halo" cx="50%" cy="44%" r="46%">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>

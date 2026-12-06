@@ -80,3 +80,12 @@
     transform: none;
   }
 }
+
+/* ---------------------------------------------------------------
+   Portada
+   Degradado en diagonal sobre el azul de marca, para que el bloque
+   de bienvenida no se vea como un rectángulo de color plano.
+   --------------------------------------------------------------- */
+.portada {
+  background: linear-gradient(135deg, #0056b3 0%, #0a66c2 45%, #004494 100%);
+}

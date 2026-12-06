@@ -50,7 +50,7 @@ export default function Inicio({ onAgregar }: InicioProps) {
 
   return (
     <>
-      <section className="bg-primary text-white py-5">
+      <section className="portada text-white py-5">
         <div className="container text-center py-4">
           <h1 className="display-5 fw-bold">Tu próximo dispositivo empieza aquí</h1>
           <p className="lead mx-auto mb-4" style={{ maxWidth: "36rem" }}>

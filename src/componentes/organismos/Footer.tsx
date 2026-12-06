@@ -10,7 +10,10 @@ export default function Footer() {
   const anio = new Date().getFullYear();
 
   return (
-    <footer className="bg-dark text-light mt-5">
+    /* data-bs-theme="dark" le avisa a Bootstrap que esta zona tiene fondo
+       oscuro, para que los colores de texto atenuado se calculen en claro
+       y no en gris oscuro, que sobre negro resultaba ilegible. */
+    <footer className="bg-dark text-light mt-5" data-bs-theme="dark">
       <div className="container py-5">
         <div className="row g-4">
           <div className="col-12 col-md-4">
