@@ -1,13 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
-     role="img" aria-label="Audífonos Pulse ANC" font-family="Arial, Helvetica, sans-serif">
-  <rect width="800" height="600" fill="#F7E6D5"/>
-  <g fill="none" stroke="#6B3410" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"
+     width="800" height="600" role="img" aria-label="Audífonos Pulse ANC">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF4EC"/>
+      <stop offset="1" stop-color="#F0D9C6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="46%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="difuminar" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="difuminarSuave" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <linearGradient id="arco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3C4654"/><stop offset="1" stop-color="#232A33"/>
+    </linearGradient>
+    <linearGradient id="copa" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58646F"/><stop offset=".45" stop-color="#39434E"/>
+      <stop offset="1" stop-color="#1F262E"/>
+    </linearGradient>
+    <linearGradient id="almohadilla" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A535E"/><stop offset="1" stop-color="#262D35"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D7DCE2"/><stop offset="1" stop-color="#9AA3AD"/>
+    </linearGradient>
+  </defs>
 
-      <path d="M248 330 v-20 a152 152 0 0 1 304 0 v20"/>
-      <rect x="208" y="320" width="76" height="130" rx="30"/>
-      <rect x="516" y="320" width="76" height="130" rx="30"/>
-      <line x1="248" y1="350" x2="248" y2="420" opacity=".35"/>
-      <line x1="552" y1="350" x2="552" y2="420" opacity=".35"/>
-      </g>
-  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#6B3410">Audífonos Pulse ANC</text>
+  <rect width="800" height="600" fill="url(#fondo)"/>
+  <rect width="800" height="600" fill="url(#halo)"/>
+  <ellipse cx="400" cy="500" rx="196" ry="22" fill="#0B1A2B" opacity=".28" filter="url(#difuminar)"/>
+  <!-- diadema -->
+  <path d="M218 356 V300 a182 182 0 0 1 364 0 v56"
+        fill="none" stroke="url(#arco)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M232 340 V300 a168 168 0 0 1 336 0 v40"
+        fill="none" stroke="#8D98A5" stroke-width="7" stroke-linecap="round" opacity=".35"/>
+  <!-- varillas -->
+  <rect x="207" y="330" width="22" height="64" rx="11" fill="url(#metal)"/>
+  <rect x="571" y="330" width="22" height="64" rx="11" fill="url(#metal)"/>
+  <!-- copas -->
+  <rect x="166" y="358" width="104" height="146" rx="48" fill="url(#copa)"/>
+  <rect x="530" y="358" width="104" height="146" rx="48" fill="url(#copa)"/>
+  <ellipse cx="218" cy="431" rx="34" ry="52" fill="url(#almohadilla)"/>
+  <ellipse cx="582" cy="431" rx="34" ry="52" fill="url(#almohadilla)"/>
+  <ellipse cx="218" cy="431" rx="22" ry="38" fill="#141A20" opacity=".55"/>
+  <ellipse cx="582" cy="431" rx="22" ry="38" fill="#141A20" opacity=".55"/>
+  <!-- brillos -->
+  <path d="M186 386 q16 -20 42 -22" stroke="#FFFFFF" stroke-opacity=".3"
+        stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M550 386 q16 -20 42 -22" stroke="#FFFFFF" stroke-opacity=".3"
+        stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="256" cy="486" r="6" fill="#F08C3A"/>
 </svg>

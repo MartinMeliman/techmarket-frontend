@@ -1,13 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
-     role="img" aria-label="Control Grip Pro" font-family="Arial, Helvetica, sans-serif">
-  <rect width="800" height="600" fill="#F0E1F3"/>
-  <g fill="none" stroke="#4A2050" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"
+     width="800" height="600" role="img" aria-label="Control inalámbrico Grip Pro">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EDF2F7"/>
+      <stop offset="1" stop-color="#CBD5E0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="46%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="difuminar" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="difuminarSuave" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <linearGradient id="mando" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4C5663"/><stop offset=".45" stop-color="#333B45"/>
+      <stop offset="1" stop-color="#1E242B"/>
+    </linearGradient>
+    <linearGradient id="palanca" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A6571"/><stop offset="1" stop-color="#252B33"/>
+    </linearGradient>
+  </defs>
 
-      <path d="M268 250 h264 a92 92 0 0 1 86 124 l-28 76 a56 56 0 0 1 -96 12 l-24 -32 h-140 l-24 32 a56 56 0 0 1 -96 -12 l-28 -76 a92 92 0 0 1 86 -124 z"/>
-      <line x1="288" y1="330" x2="344" y2="330"/>
-      <line x1="316" y1="302" x2="316" y2="358"/>
-      <circle cx="486" cy="312" r="15"/>
-      <circle cx="528" cy="350" r="15"/>
-      </g>
-  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#4A2050">Control Grip Pro</text>
+  <rect width="800" height="600" fill="url(#fondo)"/>
+  <rect width="800" height="600" fill="url(#halo)"/>
+  <ellipse cx="400" cy="470" rx="220" ry="22" fill="#0B1A2B" opacity=".28" filter="url(#difuminar)"/>
+  <!-- cuerpo con empuñaduras -->
+  <path d="M260 236 h280 a92 92 0 0 1 92 92 q0 54 -34 88 q-30 30 -62 10
+           l-52 -42 h-168 l-52 42 q-32 20 -62 -10 q-34 -34 -34 -88
+           a92 92 0 0 1 92 -92 z"
+        fill="url(#mando)"/>
+  <!-- gatillos superiores -->
+  <rect x="236" y="214" width="92" height="30" rx="15" fill="#3A434E"/>
+  <rect x="472" y="214" width="92" height="30" rx="15" fill="#3A434E"/>
+  <!-- cruceta -->
+  <g fill="#161B21">
+    <rect x="276" y="312" width="24" height="68" rx="7"/>
+    <rect x="254" y="334" width="68" height="24" rx="7"/>
+  </g>
+  <!-- botones de acción -->
+  <circle cx="530" cy="318" r="16" fill="#E4C85A"/>
+  <circle cx="562" cy="348" r="16" fill="#D9594C"/>
+  <circle cx="498" cy="348" r="16" fill="#5B8FD6"/>
+  <circle cx="530" cy="378" r="16" fill="#5FB37A"/>
+  <!-- palancas -->
+  <circle cx="340" cy="404" r="30" fill="#1A1F25"/>
+  <circle cx="340" cy="400" r="25" fill="url(#palanca)"/>
+  <circle cx="460" cy="404" r="30" fill="#1A1F25"/>
+  <circle cx="460" cy="400" r="25" fill="url(#palanca)"/>
+  <!-- botones centrales -->
+  <circle cx="400" cy="306" r="13" fill="#1A1F25"/>
+  <circle cx="400" cy="306" r="7" fill="#7FD4A8" opacity=".85"/>
+  <rect x="356" y="336" width="24" height="10" rx="5" fill="#1A1F25"/>
+  <rect x="420" y="336" width="24" height="10" rx="5" fill="#1A1F25"/>
+  <!-- brillo superior -->
+  <path d="M276 250 q124 -22 248 0" stroke="#FFFFFF" stroke-opacity=".16"
+        stroke-width="12" fill="none" stroke-linecap="round"/>
 </svg>

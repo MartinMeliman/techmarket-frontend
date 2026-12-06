@@ -1,14 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
-     role="img" aria-label="Consola PlayBox Serie X" font-family="Arial, Helvetica, sans-serif">
-  <rect width="800" height="600" fill="#DCEDE4"/>
-  <g fill="none" stroke="#1F4536" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"
+     width="800" height="600" role="img" aria-label="Consola PlayBox Serie X">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ECF1F6"/>
+      <stop offset="1" stop-color="#C8D2DD"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="46%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="difuminar" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="difuminarSuave" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <linearGradient id="torre" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#171B21"/><stop offset=".35" stop-color="#2B323B"/>
+      <stop offset=".8" stop-color="#1B2026"/><stop offset="1" stop-color="#11151A"/>
+    </linearGradient>
+    <linearGradient id="tapaSup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39424D"/><stop offset="1" stop-color="#20262D"/>
+    </linearGradient>
+    <radialGradient id="rejilla" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#4ADE80" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#16A34A" stop-opacity=".12"/>
+    </radialGradient>
+  </defs>
 
-      <rect x="215" y="150" width="130" height="310" rx="14"/>
-      <rect x="370" y="150" width="215" height="310" rx="14" opacity=".35"/>
-      <circle cx="280" cy="210" r="16"/>
-      <line x1="248" y1="400" x2="312" y2="400"/>
-      <line x1="415" y1="225" x2="540" y2="225"/>
-      <line x1="415" y1="275" x2="505" y2="275"/>
-      </g>
-  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#1F4536">Consola PlayBox Serie X</text>
+  <rect width="800" height="600" fill="url(#fondo)"/>
+  <rect width="800" height="600" fill="url(#halo)"/>
+  <ellipse cx="400" cy="512" rx="142" ry="18" fill="#0B1A2B" opacity=".28" filter="url(#difuminar)"/>
+  <!-- cara superior, en leve perspectiva, con la rejilla de ventilación -->
+  <path d="M292 136 l20 -22 h176 l20 22 z" fill="url(#tapaSup)"/>
+  <path d="M308 132 l12 -14 h160 l12 14 z" fill="#0C0F13"/>
+  <path d="M308 132 l12 -14 h160 l12 14 z" fill="url(#rejilla)"/>
+  <g fill="#0A0D10" opacity=".75"><circle cx="330" cy="121" r="2.4"/><circle cx="350" cy="121" r="2.4"/><circle cx="370" cy="121" r="2.4"/><circle cx="390" cy="121" r="2.4"/><circle cx="410" cy="121" r="2.4"/><circle cx="430" cy="121" r="2.4"/><circle cx="450" cy="121" r="2.4"/><circle cx="470" cy="121" r="2.4"/><circle cx="330" cy="128" r="2.4"/><circle cx="350" cy="128" r="2.4"/><circle cx="370" cy="128" r="2.4"/><circle cx="390" cy="128" r="2.4"/><circle cx="410" cy="128" r="2.4"/><circle cx="430" cy="128" r="2.4"/><circle cx="450" cy="128" r="2.4"/><circle cx="470" cy="128" r="2.4"/></g>
+  <!-- cuerpo: torre rectangular -->
+  <rect x="292" y="134" width="216" height="366" rx="16" fill="url(#torre)"/>
+  <!-- reflejo vertical y arista iluminada -->
+  <rect x="304" y="150" width="24" height="334" rx="12" fill="#FFFFFF" opacity=".08"/>
+  <rect x="488" y="150" width="8" height="334" rx="4" fill="#FFFFFF" opacity=".04"/>
+  <rect x="292" y="134" width="216" height="3" fill="#FFFFFF" opacity=".12"/>
+  <!-- ranura del lector óptico -->
+  <rect x="330" y="404" width="140" height="7" rx="3.5" fill="#0B0E12"/>
+  <!-- botón de encendido y puertos -->
+  <circle cx="340" cy="446" r="10" fill="#0D1014"/>
+  <circle cx="340" cy="446" r="4.5" fill="#4ADE80"/>
+  <rect x="368" y="440" width="46" height="12" rx="6" fill="#0D1014"/>
+  <rect x="428" y="440" width="20" height="12" rx="5" fill="#0D1014"/>
+  <!-- pie -->
+  <rect x="306" y="496" width="188" height="12" rx="6" fill="#171C22"/>
 </svg>

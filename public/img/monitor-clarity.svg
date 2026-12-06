@@ -1,12 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"
-     role="img" aria-label="Monitor Clarity 27" font-family="Arial, Helvetica, sans-serif">
-  <rect width="800" height="600" fill="#D7EDED"/>
-  <g fill="none" stroke="#0F4A4A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"
+     width="800" height="600" role="img" aria-label="Monitor Clarity 27 QHD">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EAF0F6"/>
+      <stop offset="1" stop-color="#C5D1DE"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="46%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="difuminar" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="difuminarSuave" x="-40%" y="-80%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <linearGradient id="marco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2E3741"/><stop offset=".5" stop-color="#434E5A"/>
+      <stop offset="1" stop-color="#232A32"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0EA5E9"/><stop offset=".4" stop-color="#6366F1"/>
+      <stop offset=".75" stop-color="#A855F7"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="reflejoM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".26"/>
+      <stop offset=".45" stop-color="#FFFFFF" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pie" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B333B"/><stop offset=".5" stop-color="#4A555F"/>
+      <stop offset="1" stop-color="#262D34"/>
+    </linearGradient>
+  </defs>
 
-      <rect x="150" y="140" width="500" height="300" rx="14"/>
-      <rect x="186" y="176" width="428" height="228" rx="6" opacity=".35"/>
-      <line x1="400" y1="440" x2="400" y2="490"/>
-      <line x1="310" y1="492" x2="490" y2="492"/>
-      </g>
-  <text x="400" y="552" text-anchor="middle" font-size="27" font-weight="bold" fill="#0F4A4A">Monitor Clarity 27</text>
+  <rect width="800" height="600" fill="url(#fondo)"/>
+  <rect width="800" height="600" fill="url(#halo)"/>
+  <ellipse cx="400" cy="506" rx="160" ry="18" fill="#0B1A2B" opacity=".28" filter="url(#difuminar)"/>
+  <!-- pie -->
+  <path d="M372 400 h56 v72 h-56 z" fill="url(#pie)"/>
+  <path d="M300 492 q0 -16 20 -18 h160 q20 2 20 18 a8 8 0 0 1 -8 8 H308 a8 8 0 0 1 -8 -8 z"
+        fill="url(#pie)"/>
+  <!-- marco y panel -->
+  <rect x="126" y="116" width="548" height="302" rx="14" fill="url(#marco)"/>
+  <rect x="138" y="128" width="524" height="264" rx="6" fill="#0B1118"/>
+  <rect x="144" y="134" width="512" height="252" rx="4" fill="url(#panel)"/>
+  <rect x="144" y="134" width="512" height="252" rx="4" fill="url(#reflejoM)"/>
+  <!-- contenido tenue -->
+  <g fill="#FFFFFF" opacity=".22">
+    <rect x="176" y="166" width="180" height="12" rx="6"/>
+    <rect x="176" y="192" width="300" height="8" rx="4"/>
+    <rect x="176" y="212" width="250" height="8" rx="4"/>
+    <rect x="176" y="248" width="208" height="112" rx="8"/>
+    <rect x="404" y="248" width="208" height="54" rx="8"/>
+    <rect x="404" y="312" width="208" height="48" rx="8"/>
+  </g>
+  <circle cx="400" cy="406" r="3.4" fill="#6ADFA0"/>
 </svg>
