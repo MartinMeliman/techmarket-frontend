@@ -17,6 +17,7 @@ interface Props {
   alCambiar: (valor: string) => void;     // Recibe la función que actualiza el valor
   marcador?: string;
   autocompletar?: string;
+  sugerencias?: string[];
   error?: string;
 }
 
@@ -28,6 +29,7 @@ function CampoFormulario({
   alCambiar,
   marcador,
   autocompletar,
+  sugerencias,
   error,
 }: Props) {
   return (
@@ -43,6 +45,7 @@ function CampoFormulario({
         alCambiar={alCambiar}
         marcador={marcador}
         autocompletar={autocompletar}
+        sugerencias={sugerencias}
         invalido={error ? true : false}
         describePor={error ? `${nombre}-error` : undefined}
       />

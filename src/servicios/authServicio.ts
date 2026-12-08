@@ -39,3 +39,17 @@ export function obtenerPerfil(): Promise<{ correo: string; roles: string[] }> {
     conToken: true,
   });
 }
+
+/**
+ * POST /api/auth/renovar
+ *
+ * Pide un token nuevo presentando el que está vigente, sin volver a
+ * escribir la contraseña. Así una sesión en uso no se corta de golpe
+ * al cumplirse las ocho horas de vigencia del token.
+ */
+export function renovarToken(): Promise<RespuestaAuth> {
+  return peticion<RespuestaAuth>("/auth/renovar", {
+    metodo: "POST",
+    conToken: true,
+  });
+}

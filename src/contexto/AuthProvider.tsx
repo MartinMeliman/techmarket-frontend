@@ -74,8 +74,17 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
     authServicio
       .obtenerPerfil()
       .then(() => {
-        // El token sigue vigente: se conserva la sesión.
+        // El token sigue vigente: se conserva la sesión y, de paso, se
+        // pide uno nuevo para que la cuenta atrás de las ocho horas
+        // vuelva a empezar. Si la renovación falla, no se toca nada: el
+        // token actual todavía sirve.
         if (!cancelado) setCargando(false);
+        return authServicio
+          .renovarToken()
+          .then((r) => {
+            if (!cancelado) guardarToken(r.token);
+          })
+          .catch(() => undefined);
       })
       .catch(() => {
         if (!cancelado) {

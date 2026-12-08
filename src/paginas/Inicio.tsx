@@ -102,7 +102,40 @@ export default function Inicio({ onAgregar }: InicioProps) {
         </div>
       </section>
 
+      {/* Video de presentación. Se sirve desde el propio proyecto, en
+          public/video, y no desde un servicio externo, para que la
+          página funcione igual sin conexión a internet. */}
       <section className="bg-body-tertiary py-5">
+        <div className="container">
+          <div className="row g-4 g-lg-5 align-items-center">
+            <div className="col-12 col-lg-5">
+              <h2 className="h3">Conoce TechMarket en menos de un minuto</h2>
+              <p className="text-body-secondary mb-0">
+                Un recorrido por la tienda: cómo buscar un equipo en el
+                catálogo, filtrar por categoría, revisar la ficha con sus
+                especificaciones y seguir tu pedido desde tu cuenta.
+              </p>
+            </div>
+            <div className="col-12 col-lg-7">
+              <video
+                className="w-100 rounded shadow-sm"
+                controls
+                preload="metadata"
+                poster="/video/portada-video.jpg"
+              >
+                <source
+                  src="/video/presentacion-techmarket.mp4"
+                  type="video/mp4"
+                />
+                Tu navegador no puede reproducir este video.{" "}
+                <a href="/video/presentacion-techmarket.mp4">Descárgalo aquí.</a>
+              </video>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-5">
         <div className="container">
           <div className="d-flex justify-content-between align-items-baseline flex-wrap gap-2 mb-4">
             <h2 className="h3 mb-0">Ofertas de la semana</h2>

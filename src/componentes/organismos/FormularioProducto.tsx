@@ -27,6 +27,20 @@ const VACIO: ProductoFormulario = {
   specs: [],
 };
 
+/* Marcas que ya existen en el catálogo. Se ofrecen como sugerencias en
+   el campo Marca, para que el mismo fabricante no quede escrito de dos
+   formas distintas. No restringen: se puede escribir cualquier otra. */
+const MARCAS_CONOCIDAS = [
+  "Vertex",
+  "Atlas",
+  "Nova",
+  "Pulse",
+  "PlayBox",
+  "Grip",
+  "Forge",
+  "Clarity",
+];
+
 interface FormularioProductoProps {
   producto?: Producto | null;
   guardando: boolean;
@@ -215,6 +229,7 @@ export default function FormularioProducto({
                 valor={datos.marca}
                 alCambiar={(v) => actualizar("marca", v)}
                 marcador="Vertex"
+                sugerencias={MARCAS_CONOCIDAS}
               />
             </div>
             <div className="col-12 col-md-4">

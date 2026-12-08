@@ -16,6 +16,9 @@ interface Props {
   autocompletar?: string;
   invalido?: boolean;
   describePor?: string;
+  /* Lista de valores propuestos. El navegador los ofrece mientras el
+     usuario escribe, sin impedirle escribir uno distinto. */
+  sugerencias?: string[];
 }
 
 function Input({
@@ -27,20 +30,34 @@ function Input({
   autocompletar,
   invalido = false,
   describePor,
+  sugerencias,
 }: Props) {
+  const idSugerencias = sugerencias ? `${nombre}-sugerencias` : undefined;
+
   return (
-    <input
-      id={nombre}
-      name={nombre}
-      type={tipo}
-      className={invalido ? "form-control is-invalid" : "form-control"}
-      value={valor}
-      placeholder={marcador}
-      autoComplete={autocompletar}
-      aria-invalid={invalido}
-      aria-describedby={describePor}
-      onChange={(e) => alCambiar(e.target.value)}
-    />
+    <>
+      <input
+        id={nombre}
+        name={nombre}
+        type={tipo}
+        className={invalido ? "form-control is-invalid" : "form-control"}
+        value={valor}
+        placeholder={marcador}
+        autoComplete={autocompletar}
+        aria-invalid={invalido}
+        aria-describedby={describePor}
+        list={idSugerencias}
+        onChange={(e) => alCambiar(e.target.value)}
+      />
+
+      {sugerencias && (
+        <datalist id={idSugerencias}>
+          {sugerencias.map((s) => (
+            <option key={s} value={s} />
+          ))}
+        </datalist>
+      )}
+    </>
   );
 }
 
