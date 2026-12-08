@@ -10,6 +10,11 @@ según el patrón **Atomic Design**.
 El backend de este proyecto vive en un repositorio aparte:
 <https://github.com/MartinMeliman/techmarket-backend>
 
+> **¿Problemas para ejecutarlo?** En `documentacion/TechMarket_Demostracion.mp4`
+> hay una grabación de 37 segundos con el sistema funcionando de principio a
+> fin: catálogo, filtros, detalle, inicio de sesión y panel de administración.
+> Los pasos de ejecución están en `COMO-EJECUTAR.pdf`.
+
 ## Integrantes
 
 - Martín Meliman
