@@ -34,7 +34,10 @@ export default function Contacto() {
 
       <hr className="mb-4" />
 
-      <div className="row g-5">
+      {/* La separacion g-5 solo desde pantallas grandes: en telefono
+          su margen negativo supera el relleno del contenedor y
+          provoca desplazamiento horizontal. */}
+      <div className="row g-4 g-lg-5">
         <div className="col-12 col-lg-7">
           <FormularioContacto />
         </div>

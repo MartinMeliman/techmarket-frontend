@@ -8,7 +8,7 @@ import {
   listarProductos,
 } from "../servicios/productoServicio";
 import { ErrorApi } from "../servicios/api";
-import { formatearPeso } from "../componentes/atomos/Precio";
+import { formatearPeso } from "../utilidades/formato";
 import Etiqueta from "../componentes/atomos/Etiqueta";
 import Boton from "../componentes/atomos/Boton";
 import FormularioProducto from "../componentes/organismos/FormularioProducto";

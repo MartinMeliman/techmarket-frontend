@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import type { DatosRegistro, ErroresRegistro } from "../../types/Producto";
-import { usarAuth } from "../../contexto/usarAuth";
+import { useAuth } from "../../contexto/useAuth";
 import { ErrorApi } from "../../servicios/api";
 import CampoFormulario from "../moleculas/CampoFormulario";
 import Boton from "../atomos/Boton";
@@ -30,7 +30,7 @@ function FormularioRegistro() {
   const [errorServidor, setErrorServidor] = useState("");
   const [enviando, setEnviando] = useState(false);
 
-  const { registrar } = usarAuth();
+  const { registrar } = useAuth();
   const navegar = useNavigate();
 
   function actualizar(campo: keyof DatosRegistro, valor: string | boolean) {

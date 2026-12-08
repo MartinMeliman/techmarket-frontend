@@ -1,5 +1,5 @@
 import { Link, NavLink, useNavigate } from "react-router-dom";
-import { usarAuth } from "../../contexto/usarAuth";
+import { useAuth } from "../../contexto/useAuth";
 
 /* =========================================================
    ORGANISMO: Navbar
@@ -17,7 +17,7 @@ interface NavbarProps {
 }
 
 export default function Navbar({ cantidadCarrito }: NavbarProps) {
-  const { usuario, autenticado, esAdmin, cerrarSesion } = usarAuth();
+  const { usuario, autenticado, esAdmin, cerrarSesion } = useAuth();
   const navegar = useNavigate();
 
   const claseEnlace = ({ isActive }: { isActive: boolean }) =>

@@ -46,9 +46,13 @@ function borrarUsuario(): void {
 
 export default function AuthProvider({ children }: { children: ReactNode }) {
   // Se parte con lo que haya quedado guardado, para que al recargar
-  // la página el nombre del usuario aparezca de inmediato.
-  const [usuario, setUsuario] = useState<UsuarioSesion | null>(leerUsuarioGuardado);
-  const [cargando, setCargando] = useState(true);
+  // la página el nombre del usuario aparezca de inmediato. Solo se
+  // considera la sesión si además hay token: sin token no hay nada que
+  // comprobar, así que tampoco se entra en estado de carga.
+  const [usuario, setUsuario] = useState<UsuarioSesion | null>(() =>
+    leerToken() ? leerUsuarioGuardado() : null,
+  );
+  const [cargando, setCargando] = useState(() => leerToken() !== null);
 
   /**
    * Al abrir la aplicación se comprueba contra el backend que el token
@@ -59,9 +63,9 @@ export default function AuthProvider({ children }: { children: ReactNode }) {
     const token = leerToken();
 
     if (!token) {
-      setUsuario(null);
+      // Puede haber quedado un usuario guardado de una sesión cuyo token
+      // ya desapareció. Se limpia para que no reaparezca más adelante.
       borrarUsuario();
-      setCargando(false);
       return;
     }
 

@@ -5,9 +5,12 @@ import { Link } from "react-router-dom";
    Pie informativo común a todas las páginas.
    ========================================================= */
 
+/* Se calcula una sola vez al cargar el módulo, no en cada renderizado:
+   leer la fecha es una operación impura y React espera que el cuerpo
+   del componente dé siempre el mismo resultado con las mismas props. */
+const anio = new Date().getFullYear();
+
 export default function Footer() {
-  // Se calcula al renderizar, así no queda un año fijo en el código
-  const anio = new Date().getFullYear();
 
   return (
     /* data-bs-theme="dark" le avisa a Bootstrap que esta zona tiene fondo

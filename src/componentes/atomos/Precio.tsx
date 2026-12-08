@@ -4,19 +4,12 @@
    lo muestra tachado junto al descuento.
    ========================================================= */
 
+import { formatearPeso } from "../../utilidades/formato";
+
 interface PrecioProps {
   valor: number;
   valorAnterior?: number;
   grande?: boolean;
-}
-
-/** Convierte 534990 en "$534.990" usando el formato chileno. */
-export function formatearPeso(valor: number): string {
-  return valor.toLocaleString("es-CL", {
-    style: "currency",
-    currency: "CLP",
-    maximumFractionDigits: 0,
-  });
 }
 
 export default function Precio({ valor, valorAnterior, grande = false }: PrecioProps) {

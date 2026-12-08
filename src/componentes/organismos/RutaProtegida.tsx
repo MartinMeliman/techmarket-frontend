@@ -1,6 +1,6 @@
 import { Navigate, useLocation } from "react-router-dom";
 import type { ReactNode } from "react";
-import { usarAuth } from "../../contexto/usarAuth";
+import { useAuth } from "../../contexto/useAuth";
 
 /* =========================================================
    ORGANISMO: RutaProtegida
@@ -23,7 +23,7 @@ export default function RutaProtegida({
   children,
   soloAdmin = false,
 }: RutaProtegidaProps) {
-  const { autenticado, esAdmin, cargando } = usarAuth();
+  const { autenticado, esAdmin, cargando } = useAuth();
   const ubicacion = useLocation();
 
   // Mientras se comprueba el token guardado no se decide nada,

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import type { DatosLogin, ErroresLogin } from "../../types/Producto";
-import { usarAuth } from "../../contexto/usarAuth";
+import { useAuth } from "../../contexto/useAuth";
 import { ErrorApi } from "../../servicios/api";
 import CampoFormulario from "../moleculas/CampoFormulario";
 import Boton from "../atomos/Boton";
@@ -23,7 +23,7 @@ function FormularioLogin() {
   const [errorServidor, setErrorServidor] = useState("");
   const [enviando, setEnviando] = useState(false);
 
-  const { iniciarSesion } = usarAuth();
+  const { iniciarSesion } = useAuth();
   const navegar = useNavigate();
   const ubicacion = useLocation();
 
