@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Route, Routes } from "react-router-dom";
+import { Link, Route, Routes } from "react-router-dom";
 import type { Producto } from "./types/Producto";
 import Navbar from "./componentes/organismos/Navbar";
 import Footer from "./componentes/organismos/Footer";
@@ -74,12 +74,15 @@ export default function App() {
           <Route
             path="*"
             element={
-              <div className="container py-5 text-center">
+              <section className="container py-5 text-center">
                 <h1 className="h3">Página no encontrada</h1>
                 <p className="text-secondary">
                   La dirección que escribiste no corresponde a ninguna sección del sitio.
                 </p>
-              </div>
+                <Link className="btn btn-primary mt-3" to="/catalogo">
+                  Volver al catálogo
+                </Link>
+              </section>
             }
           />
         </Routes>
