@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import type { Categoria, Producto, ProductoFormulario } from "../../types/Producto";
 import { CATEGORIAS, NOMBRE_CATEGORIA } from "../../types/Producto";
 import CampoFormulario from "../moleculas/CampoFormulario";
@@ -41,6 +41,22 @@ const MARCAS_CONOCIDAS = [
   "Clarity",
 ];
 
+/** Pasa un producto existente a la forma que usa el formulario. */
+function desdeProducto(p: Producto): ProductoFormulario {
+  return {
+    titulo: p.titulo,
+    descripcion: p.descripcion,
+    precio: p.precio,
+    precioAnterior: p.precioAnterior ?? null,
+    categoria: p.categoria,
+    marca: p.marca,
+    anio: p.anio,
+    imagen: p.imagen,
+    stock: p.stock,
+    specs: p.specs,
+  };
+}
+
 interface FormularioProductoProps {
   producto?: Producto | null;
   guardando: boolean;
@@ -54,32 +70,17 @@ export default function FormularioProducto({
   onGuardar,
   onCancelar,
 }: FormularioProductoProps) {
-  const [datos, setDatos] = useState<ProductoFormulario>(VACIO);
-  const [specsTexto, setSpecsTexto] = useState("");
+  /* Los campos se inicializan directamente desde el producto recibido,
+     no con un efecto que los corrija después. Para que esto funcione al
+     pasar de un producto a otro, AdminProductos le da al formulario una
+     propiedad key distinta por producto, y React lo vuelve a montar. */
+  const [datos, setDatos] = useState<ProductoFormulario>(() =>
+    producto ? desdeProducto(producto) : VACIO,
+  );
+  const [specsTexto, setSpecsTexto] = useState(() =>
+    producto ? producto.specs.join("\n") : "",
+  );
   const [error, setError] = useState("");
-
-  // Cuando cambia el producto que se está editando, se recargan los campos.
-  useEffect(() => {
-    if (producto) {
-      setDatos({
-        titulo: producto.titulo,
-        descripcion: producto.descripcion,
-        precio: producto.precio,
-        precioAnterior: producto.precioAnterior ?? null,
-        categoria: producto.categoria,
-        marca: producto.marca,
-        anio: producto.anio,
-        imagen: producto.imagen,
-        stock: producto.stock,
-        specs: producto.specs,
-      });
-      setSpecsTexto(producto.specs.join("\n"));
-    } else {
-      setDatos(VACIO);
-      setSpecsTexto("");
-    }
-    setError("");
-  }, [producto]);
 
   function actualizar<K extends keyof ProductoFormulario>(
     campo: K,

@@ -148,6 +148,10 @@ export default function AdminProductos() {
 
       {mostrandoFormulario && (
         <FormularioProducto
+          /* La key cambia al pasar de crear a editar y de un producto a
+             otro, así React monta el formulario de nuevo y sus campos se
+             inicializan solos con los datos correctos. */
+          key={enEdicion?.id ?? "nuevo"}
           producto={enEdicion}
           guardando={guardando}
           onGuardar={guardar}
